@@ -1,0 +1,38 @@
+{
+  "name": "canvas2d-webgpu-filter",
+  "version": "0.1.0",
+  "description": "Drop-in WebGPU WGSL fragment shaders for HTML5 Canvas2D",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./polyfill": {
+      "types": "./dist/polyfill.d.ts",
+      "import": "./dist/polyfill.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "webgpu",
+    "canvas2d",
+    "shader",
+    "wgsl",
+    "filter",
+    "graphics"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@webgpu/types": "^0.1.50",
+    "typescript": "^5.6.0"
+  }
+}
