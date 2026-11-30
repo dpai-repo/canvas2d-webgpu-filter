@@ -7,7 +7,7 @@ Drop-in WebGPU WGSL fragment shaders for HTML5 Canvas2D with automatic uniform a
 Install directly from GitHub:
 
 ```bash
-npm install github:YOUR_USERNAME/canvas2d-webgpu-filter
+npm install github:dpai-repo/canvas2d-webgpu-filter
 ```
 
 ## Quick Start (Drop-In Polyfill)
